@@ -35,7 +35,7 @@ image: communities-give-you-people.png
   * [*Mark Padgham*](https://mpadge.eu/blog/)*, Software Review Lead at [rOpenSci](https://ropensci.org/) ([slides](https://mpadge.github.io/presentations/2026/openscapes/))*  
   * [*Yanina Bellini Saibene*](https://yabellini.netlify.app/)*, Community Manager at [rOpenSci](https://ropensci.org/), [Sovereign Tech Fellow 2026](https://www.sovereign.tech/programs/fellowship). Member of [RLadies+](https://rladies.org/) and [The Carpentries](https://carpentries.org/) Board of Directors  ([slides](https://yabellini.github.io/OpenScapes/))* 
 
-*Cross-posted at [openscapes.org/blog](https://openscapes.org/blog), [nasa-openscapes.github.io/news](https://nasa-openscapes.github.io/news.html), [nmfs-openscapes.github.io/blog](http://nmfs-openscapes.github.io/blog)*
+*Cross-posted at [openscapes.org/blog](https://openscapes.org/blog), [nasa-openscapes.github.io/news](https://nasa-openscapes.github.io/news.html), [nmfs-openscapes.github.io/blog](http://nmfs-openscapes.github.io/blog), [blog.stdlib.io](https://blog.stdlib.io/making-the-incidental-an-invitation-in-building-community/), [ropensci.org/blog](https://ropensci.org/blog/2026/11/19/comm-call-openscapes/)*
 
 —
 
