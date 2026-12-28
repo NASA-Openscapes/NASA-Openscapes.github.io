@@ -12,11 +12,6 @@ Earth science is changing. We support scientists using data from NASA Earthdata 
 
 We are influenced and inspired by many leaders and community organizers, particularly in the climate and get out the vote movements. That means, we know this isn't just about us or an effort we can do alone. We are always looking to learn from, with, and for others.
 
-**News and Upcoming Events:**
-
-- [earthaccess hackathon @ AGU 2026](https://nasa-openscapes.github.io/news/2026-12-09-earthaccess-hackday/)
-- Open Communities in the age of AI. Making the incidental an invitation in building community [Community Call summary post](https://nasa-openscapes.github.io/news/2026-11-19_communities_age_ai/). 
-
 Learn about our recent work: [News](news.qmd) • [Presentations](/about.qmd#slides) • [Flywheel Preprint](https://nasa-openscapes.github.io/about.html#flywheel-preprint) • [White Paper: The Value of Hosted JupyterHubs](https://nasa-openscapes.github.io/about.html#white-paper-value-of-hosted-jupyterhubs)
 
 ![](images/earthaccesslogo.png){fig-alt="hexagonal earthaccess logo, an illustrated earth as pixels with blue text arcing across" fig-align="left" width="30"} [earthaccess](https://earthaccess.readthedocs.io/en/latest/) python library • [Earth Science Data Simplified](https://www.earthdata.nasa.gov/learn/blog/earthaccess) (NASA Earthdata blog!)

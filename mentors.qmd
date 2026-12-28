@@ -18,7 +18,7 @@ Building from successes and momentum 2021-2026, we are sharing our 2027 goals ea
 
 **To join our events**: Check our [News & Events page](/news.qmd) for registration to events. Mentors will be leading events starting in late spring/summer, and information about the Notebook Clinic / Champions Cohort will be posted in late summer.
 
-## 2027 Activities mapped on ESDIS Goals 
+## 2027 Activities mapped on ESDIS Goals
 
 Here are our 2027 planned activities, mapped onto ESDIS goals as we understand them in October 2026.
 
@@ -104,9 +104,9 @@ Openscapes is currently listed as a Coordination role for the Science Enablement
 
     -   Annual cadence, like Champions, personal invitations to Coworking
 
--   **Bi-annual Mentors “Unconf” working meetings** - one in-person, one online.
+-   **Mentors “Unconf” working meetings**
 
-    -   Mentors Unconf in person, July 16-18, 2027, co-located with ESIP in Buffalo, NY
+    -   We aspire to have bi-annual unconfs, one in person and one online.
 
 -   **Maintain open science relationships** (2i2c, EarthMover, Carpentries, Pangeo, CNG, rOpenSci, pyOpenSci, Posit)
 
@@ -130,9 +130,9 @@ We meet each week in different formats to move our work forward in different way
 
 1.  **All Year** We have recurring biweekly Mentor Calls, Coworking sessions, and Hackdays.
 
-2.  **Summer and ESIP meeting -** In July and August we planned to take a break from our biweekly calls to let this group rest. However, there was interest to keep the momentum and ability to collaborate with anyone available, so we have continued to host biweekly calls and move forward with AGU workshop proposals, and have guest speakers. In July many Mentors meet for the ESIP Summer Conference.
+2.  **Spring Champions Cohort -** We will support research teams to learn, discuss, and plan what transitioning their workflows with NASA Earthdata could look like in the Cloud.
 
-3.  **Fall Champions Cohort -** We will support research teams to learn, discuss, and plan what transitioning their workflows with NASA Earthdata could look like in the Cloud. 2022-2024 Cohorts were during the Spring.
+3.  **Summer and ESIP meeting -** In July and August we planned to take a break from our biweekly calls to let this group rest. However, there was interest to keep the momentum and ability to collaborate with anyone available, so we have continued to host biweekly calls and move forward with AGU workshop proposals, and have guest speakers. In July many Mentors meet for the ESIP Summer Conference.
 
 4.  **Fall -** We regroup in Fall. Our initial call will include sharing plans, UWGs and other events on the calendar and continuing onboarding new DAAC mentors. In preparing for AGU workshops in December, returning DAAC mentors will lead teaching dry runs with the cloud tutorials as a way to onboard the group to data access in the cloud and to get your fresh perspective on our existing material. (What works? What's confusing?).
 
